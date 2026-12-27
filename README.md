@@ -3,7 +3,7 @@
 A comprehensive, responsive B2B cross-border trade and global sourcing **Products Page** built with **React, Vite, and Tailwind CSS** using a clean Orange & White corporate theme.
 
 ## Live Demo
-- **Live Website URL:** *(Vercel पर डिप्लॉय करने के बाद अपना लाइव लिंक यहाँ पेस्ट करें)*
+- **Live Website URL:** https://neon-marketplace-mocha.vercel.app
 
 ## Key Features & Trade Architecture
 - **Corporate Header & Smart Hero Search:** Top orange utility bar (country selector, multi-language & multi-currency switcher `USD / INR / EUR`, wishlist/compare badge, buyer/supplier portal triggers), sub-navigation bar, and world-map hero banner with AI Mode, Image Search, and File Search.
@@ -23,7 +23,7 @@ A comprehensive, responsive B2B cross-border trade and global sourcing **Product
 ## Local Setup & Installation
 1. Clone the repository:
    ```bash
-   git clone <YOUR_GITHUB_REPO_URL>
+   git clone https://github.com/awasthisrishti104-afk/neon_marketplace.git
    ```
 2. Navigate to the project directory and install dependencies:
    ```bash
